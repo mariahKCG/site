@@ -1,4 +1,4 @@
-/* Mariah De Aurum — ivory, gold, paper (matches offers pages) */
+/* Mariah De Aurum — ivory, gold, paper; navy for night-sky bands */
 :root {
   --ivory: #faf6ee;
   --paper: #fffdf9;
@@ -6,6 +6,8 @@
   --muted: #6d6154;
   --gold: #b0893a;
   --gold-deep: #8a6a2b;
+  --navy: #121c2b;
+  --navy-deep: #0b1220;
   --line: #e4d4ae;
   --gold-light: #c4a056;
   --gold-champagne: #fffdf9;
@@ -446,6 +448,66 @@ blockquote {
   font-size: 12px;
   text-align: center;
   border-top: 1px solid var(--line);
+}
+
+/* Homepage: navy nav, hero, footer. Ivory stays for the rest of the page. */
+.home .site-header {
+  background: rgba(18, 28, 43, 0.94);
+  color: var(--gold);
+  border-bottom: 1px solid rgba(176, 137, 58, 0.35);
+}
+.home .brand,
+.home .brand a {
+  color: var(--gold);
+}
+.home .nav-links a {
+  color: #c9b896;
+}
+.home .nav-links a.active,
+.home .nav-links a:hover {
+  color: var(--ivory);
+}
+.home .hero {
+  background: var(--navy);
+  color: var(--ivory);
+  padding: 56px 0 48px;
+}
+.home .hero-crest {
+  mix-blend-mode: normal;
+  filter: brightness(1.08);
+}
+.home .hero-col-copy h1 {
+  color: var(--ivory);
+}
+.home .hero-col-copy .lead,
+.home .hero-col-copy .note,
+.home .hero-newsletter-title,
+.home .hero-newsletter-sub {
+  color: #e8dcc4;
+}
+.home .hero-col-copy .note a {
+  color: var(--gold-light);
+}
+.home .hero-newsletter {
+  border-top-color: rgba(176, 137, 58, 0.35);
+}
+.home .hero .button.ghost {
+  color: var(--ivory) !important;
+  border-color: var(--gold);
+}
+.home .hero .button.ghost:hover {
+  background: var(--gold);
+  color: var(--paper) !important;
+}
+.home .hero .book-card {
+  background: var(--paper);
+  border-color: var(--gold);
+  box-shadow: 0 0 0 6px var(--paper), 0 0 0 7px var(--gold);
+}
+.home .site-footer {
+  background: var(--navy-deep);
+  color: #c9b896;
+  border-top: 1px solid rgba(176, 137, 58, 0.35);
 }
 
 .page-hero {
